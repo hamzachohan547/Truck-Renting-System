@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truck Selection</title>
+    <link rel="stylesheet" href="common.css">
+</head>
+
+<body>
+    <div class="flex-container">
+        <h1>Thank You for Visiting Our Company</h1>
+        <h4>To rent a truck, please explore the options below and select the one you prefer:</h4>
+        <p>For further details about the trucks, please check the link below:</p>
+        <a href="/details.html" class="details-link">View Truck Details</a>
+
+        <h4>Select a Truck:</h4>
+        <form action="/pickupp.html" method="get">
+            <ol class="truck-options">
+                <li>
+                    <label>
+                        <input type="checkbox" name="truck[]" value="Chiller Truck">
+                        Chiller Truck
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="truck[]" value="Livestock Truck">
+                        Livestock Truck
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="truck[]" value="Crane Truck">
+                        Crane Truck
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="truck[]" value="Tripper Truck">
+                        Tripper Truck
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="truck[]" value="Furniture Truck">
+                        Furniture Truck
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="truck[]" value="Car Transporter">
+                        Car Transporter
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="truck[]" value="Concrete Truck">
+                        Concrete Truck
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="truck[]" value="Fire Truck">
+                        Fire Truck
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="truck[]" value="Tow Truck">
+                        Tow Truck
+                    </label>
+                </li>
+            </ol>
+
+            <h3>Select Payment Method:</h3>
+            <ul class="payment-options">
+                <li>
+                    <label>
+                        <input type="radio" name="payment" value="cash" required>
+                        Cash Payment
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="radio" name="payment" value="online" required>
+                        Online Payment (<a href="./payment.html" class="payment-link">Pay Here</a>)
+                    </label>
+                </li>
+            </ul>
+
+            <div class="button-group">
+                <button type="submit">Submit Selection</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>

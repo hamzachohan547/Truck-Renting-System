@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pickup</title>
+    <link rel="stylesheet" href="pickup.css">
+</head>
+<body>
+    <div class="pickup-container">
+        <h3 class="section-title">Truck Pickup Form</h3>
+        <form action="/last.html" method="get" class="pickup-form">
+            <div class="form-group">
+                <label for="pickup-date">Pickup Date:</label>
+                <input type="date" id="pickup-date" name="pickup_date" class="form-input" required>
+            </div>
+
+            <div class="form-group">
+                <label for="recovery-date">Recovery Date:</label>
+                <input type="date" id="recovery-date" name="recovery_date" class="form-input" required>
+            </div>
+
+            <h4 class="thank-you-message">Thank you! You can now pick up your truck!</h4>
+
+            <div class="form-group">
+                <label for="feedback">Your Feedback:</label>
+                <textarea id="feedback" name="feedback" placeholder="Give your valuable feedback..." class="feedback-textarea"></textarea>
+            </div>
+
+            <button type="submit" class="submit-button">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

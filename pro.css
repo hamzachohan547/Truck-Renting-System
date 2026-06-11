@@ -1,0 +1,78 @@
+*{
+    margin:0;
+    padding: 0;
+  }
+  body{
+    display:flex;
+    justify-content: flex-end;
+    align-items: center;
+    min-height:100vh;
+    padding-right: 70px;
+    /* background-color: coral; */
+  }
+  .video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index:-1;
+}
+ .container{
+    background-color:rgba(3, 20, 95, 0.945);
+    min-height:35vh;
+    width:33vh;
+    border-radius:1rem;
+    padding: 2rem;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  } 
+  p{
+    font-size: 20px;
+  }
+  form{
+    padding:  2rem 0 2rem 0;
+  }
+  form select,button,input{
+    width:100%;
+    outline:none;
+    border:none;
+    border-radius:0.75rem;
+  }
+  form input{
+    height:2rem;
+    border:0.15rem solid lightgray;
+   font-size:1rem;
+    padding-left: 0.5rem;
+  }
+  .dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    padding-top: 1rem;
+  }
+  .selection-container img{
+      max-width:2.5rem;
+  }
+  .dropdown i{
+    font-size: 1.5rem;
+    margin-top: 1rem;
+  }
+  .selection-container{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    border:0.15rem solid lightgray;
+    border-radius:0.5rem;
+    width:6rem;
+  }
+  .msg{
+    margin:2rem 0 2rem 0;
+  }
+  form button{
+    height:2rem;
+    background-color: purple;
+    color:white;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+  }
